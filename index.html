@@ -3,42 +3,329 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Edukron Portal</title>
+  <title>Edukron - Professional Tech Training</title>
+  <meta
+    name="description"
+    content="Edukron - Professional Tech Training in Python, Data Science, Machine Learning, AI, Generative AI, Agentic AI, Azure Data Engineering and DevOps."
+  />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header class="hero">
-    <div class="overlay"></div>
-    <div class="hero-content">
-      <h1>Edukron Portal</h1>
-      <p>One place to access my Blog, Projects, Certifications, and LMS</p>
+
+  <header class="navbar">
+    <div class="brand">
+      <img src="https://scontent-maa5-1.xx.fbcdn.net/v/t39.30808-1/495219620_122156967320526589_1870933188283799559_n.jpg" class="logo-img">
+      <div class="brand-text">
+        <h2>Edukron</h2>
+        <p>Professional Tech Training</p>
+      </div>
     </div>
+
+    <button id="menuToggle" class="menu-btn" aria-label="Toggle menu">☰</button>
+
+    <nav id="mobileMenu" class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#courses">Courses</a>
+      <a href="#services">Services</a>
+      <a href="https://your-projects-url.com" target="_blank" rel="noopener noreferrer">Projects</a>
+      <a href="https://your-blogs-url.com" target="_blank" rel="noopener noreferrer">Blogs</a>
+      <a href="https://your-certification-url.com" target="_blank" rel="noopener noreferrer">Certification Program</a>
+      <a href="https://your-lms-url.com" target="_blank" rel="noopener noreferrer">LMS</a>
+      <a href="#contact">Contact</a>
+    </nav>
   </header>
 
-  <main class="container">
-    <a class="card" href="https://edukron.com/">
-      <h2>Blog</h2>
-      <p>Read my articles, ideas, notes, and technical writeups.</p>
-    </a>
+  <section class="hero" id="home">
+    <div class="hero-inner">
+      <p class="tag">🚀 Next-Generation Tech Education</p>
+      <h1>Learn. Build. Succeed.</h1>
+      <h2>Your Future in Tech Starts Here</h2>
+      <p class="hero-text">
+        Master Python, Data Science, Machine Learning, AI, Generative AI,
+        Agentic AI, Azure Data Engineering & DevOps with real-world projects,
+        research guidance, and placement support.
+      </p>
 
-    <a class="card" href="https://github.com/EdukronCodes?tab=repositories">
-      <h2>Project Hub</h2>
-      <p>Explore my live projects, case studies, and work.</p>
-    </a>
+      <div class="hero-buttons">
+        <a href="#courses" class="btn primary-btn">Explore Courses</a>
+        <a href="#services" class="btn secondary-btn">Get Project Help</a>
+        <a href="#contact" class="btn secondary-btn">Enroll Now</a>
+      </div>
+    </div>
+  </section>
 
-    <a class="card" href="https://your-certificates-url.com">
-      <h2>Certification Programs</h2>
-      <p>View certifications, achievements, and proof of learning.</p>
-    </a>
+  <section class="stats">
+    <div class="stat-card">
+      <h3>600+</h3>
+      <p>Students Placed</p>
+    </div>
+    <div class="stat-card">
+      <h3>150+</h3>
+      <p>Projects Delivered</p>
+    </div>
+    <div class="stat-card">
+      <h3>30+</h3>
+      <p>Research Papers</p>
+    </div>
+  </section>
 
-    <a class="card" href="https://your-lms-url.com">
-      <h2>LMS</h2>
-      <p>Access courses, modules, lessons, and learning resources.</p>
-    </a>
-  </main>
+  <section class="about section">
+    <div class="container">
+      <h2>About Edukron</h2>
+      <h3>Next-Generation Training Institute</h3>
+      <p>
+        Edukron is a next-generation training institute blending cutting-edge
+        technology education with real-world applications. We train, mentor,
+        and empower students and professionals to build careers in AI, Data,
+        Cloud, and DevOps.
+      </p>
+      <p>
+        Beyond training, we provide final year projects, research assistance,
+        internships, and placements – making us a complete career launchpad.
+      </p>
 
-  <footer>
-    <p></p>
+      <div class="feature-grid">
+        <div class="mini-card">🎓 Expert Training</div>
+        <div class="mini-card">🔬 Research Support</div>
+        <div class="mini-card">💼 Career Guidance</div>
+        <div class="mini-card">🚀 Project Assistance</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="courses">
+    <div class="container">
+      <h2>Our Courses</h2>
+      <p class="section-subtitle">
+        Master In-Demand Tech Skills
+      </p>
+
+      <div class="grid">
+        <div class="card">
+          <h3>🐍 Python</h3>
+          <p>Master Python from basics to advanced programming</p>
+          <span>8 weeks • 500+ • Beginner to Advanced</span>
+        </div>
+
+        <div class="card">
+          <h3>📊 Data Science</h3>
+          <p>Complete data science with statistics and visualization</p>
+          <span>12 weeks • 400+ • Intermediate</span>
+        </div>
+
+        <div class="card">
+          <h3>🤖 Machine Learning</h3>
+          <p>Build intelligent systems with ML algorithms</p>
+          <span>10 weeks • 350+ • Advanced</span>
+        </div>
+
+        <div class="card">
+          <h3>🧠 Artificial Intelligence</h3>
+          <p>Explore AI technologies and neural networks</p>
+          <span>14 weeks • 300+ • Advanced</span>
+        </div>
+
+        <div class="card">
+          <h3>🌐 Generative AI</h3>
+          <p>Master LLMs and cutting-edge AI technologies</p>
+          <span>8 weeks • 250+ • Advanced</span>
+        </div>
+
+        <div class="card">
+          <h3>⚡ Agentic AI</h3>
+          <p>Build autonomous AI systems and agents</p>
+          <span>6 weeks • 150+ • Expert</span>
+        </div>
+
+        <div class="card">
+          <h3>🔥 PySpark</h3>
+          <p>Big data processing with Apache Spark</p>
+          <span>6 weeks • 200+ • Intermediate</span>
+        </div>
+
+        <div class="card">
+          <h3>🗄️ SQL</h3>
+          <p>Master database management and queries</p>
+          <span>4 weeks • 600+ • Beginner</span>
+        </div>
+
+        <div class="card">
+          <h3>🔧 Azure Data Factory</h3>
+          <p>Cloud data integration and ETL pipelines</p>
+          <span>5 weeks • 180+ • Intermediate</span>
+        </div>
+
+        <div class="card">
+          <h3>🔷 Azure Databricks</h3>
+          <p>Unified analytics platform for big data and ML</p>
+          <span>6 weeks • 160+ • Advanced</span>
+        </div>
+
+        <div class="card">
+          <h3>☁️ Azure Data Engineering</h3>
+          <p>End-to-end data engineering on Azure cloud</p>
+          <span>12 weeks • 220+ • Advanced</span>
+        </div>
+
+        <div class="card">
+          <h3>⚙️ Azure DevOps</h3>
+          <p>Complete DevOps lifecycle and automation</p>
+          <span>8 weeks • 190+ • Intermediate</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt-section" id="services">
+    <div class="container">
+      <h2>Our Services</h2>
+      <p class="section-subtitle">
+        Beyond Training - Complete Career Solutions
+      </p>
+
+      <div class="grid">
+        <div class="card">
+          <h3>✅ Final Year Projects</h3>
+          <p>Complete project solutions with code, reports, and presentation support.</p>
+        </div>
+
+        <div class="card">
+          <h3>📂 Research & PhD Assistance</h3>
+          <p>Comprehensive research support for academic and professional growth.</p>
+        </div>
+
+        <div class="card">
+          <h3>💻 Internships</h3>
+          <p>Hands-on training with real industry projects and certification.</p>
+        </div>
+
+        <div class="card">
+          <h3>🎯 Placement Assistance</h3>
+          <p>Complete career support to land your dream job in tech.</p>
+        </div>
+
+        <div class="card">
+          <h3>🌍 Corporate Training</h3>
+          <p>Customized training programs for teams and organizations.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>Why Edukron Stands Out?</h2>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Industry Expert Trainers</h3>
+          <p>Learn from professionals with 10+ years of industry experience.</p>
+        </div>
+
+        <div class="card">
+          <h3>Hands-on Live Projects</h3>
+          <p>Work on actual industry projects, not just theoretical concepts.</p>
+        </div>
+
+        <div class="card">
+          <h3>Project Repository & Research</h3>
+          <p>Access to extensive project library and research assistance.</p>
+        </div>
+
+        <div class="card">
+          <h3>Placement-Oriented Programs</h3>
+          <p>Curriculum designed specifically for job readiness and career success.</p>
+        </div>
+
+        <div class="card">
+          <h3>Hybrid Learning Model</h3>
+          <p>Flexible learning options combining online and classroom experiences.</p>
+        </div>
+
+        <div class="card">
+          <h3>Community & Networking</h3>
+          <p>Join a thriving community of learners and industry professionals.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="container">
+      <h2>Ready to Transform Your Career?</h2>
+      <p>
+        Join thousands of successful professionals who started their tech journey
+        with Edukron. Your future in technology starts here.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container testimonial">
+      <h2>Student Success Stories</h2>
+      <h3>Priya Sharma</h3>
+      <p class="role">Data Scientist at Microsoft • Generative AI</p>
+      <blockquote>
+        “Generative AI course at Edukron was game-changing! The hands-on approach
+        with LLMs and RAG systems got me placed at Microsoft in just 3 months.”
+      </blockquote>
+      <p class="highlight">⭐ Got placed in 3 months</p>
+    </div>
+  </section>
+
+  <section class="section alt-section" id="contact">
+    <div class="container contact-box">
+      <h2>Build Your Future with Edukron Today</h2>
+      <p>
+        Join thousands of successful professionals. Transform your career with
+        industry-leading courses and expert guidance.
+      </p>
+      <p><strong>Phone:</strong> +91-7338339898</p>
+      <p><strong>Email:</strong> info@edukron.com</p>
+      <p><strong>Website:</strong> www.edukron.com</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Edukron</h3>
+        <p>
+          Next-generation training institute empowering careers in AI, Data Science,
+          Cloud, and DevOps with real-world projects and placement support.
+        </p>
+        <p>Bangalore, India</p>
+      </div>
+
+      <div>
+        <h4>Quick Links</h4>
+        <a href="#courses">All Courses</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div>
+        <h4>Popular Courses</h4>
+        <a href="#courses">Python Programming</a>
+        <a href="#courses">Artificial Intelligence</a>
+        <a href="#courses">Azure Data Engineering</a>
+        <a href="#courses">Machine Learning</a>
+        <a href="#courses">DevOps</a>
+      </div>
+
+      <div>
+        <h4>Get in Touch</h4>
+        <p>+91-7338339898</p>
+        <p>info@edukron.com</p>
+        <p>www.edukron.com</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2024 Edukron. All rights reserved.</p>
+    </div>
   </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
